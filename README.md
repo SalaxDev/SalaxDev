@@ -9,10 +9,7 @@ Hi 👋, I'm ***Salax***, an Independent Software Developer who loves creating o
   | C               | Intermidiate   |
   | C++             | Advanced       |
   | Java            | Advanced       |
-  | C#              | Intermidiate   |
   | Python          | Intermidiate   |
-  | html, css, js   | Beginner       |
-  | Lua             | Beginner       |
 
 Like my works? Consider Supporting me:
 - ![TON](https://img.shields.io/badge/TON-blue?style=for-the-round&logo=ton&logoColor=white)<sup> :  `UQA-U38DBWVqaodSONlJgzmocWzJ4_WMk1lxHUzJQq92vWcu` </sup>
